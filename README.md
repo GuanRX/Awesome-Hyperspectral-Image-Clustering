@@ -41,7 +41,7 @@ The page collects existing papers and codes on hyperspectral image clustering. I
 
 ## Year 2025
 1. [TKDE 2025]  **Sampling Enhanced Contrastive Multi-View Remote Sensing Data Clustering with Long-Short Range Information Mining** \[[paper](https://ieeexplore.ieee.org/document/11037321)]
-2. [AAAI 2025] **Structure-Adaptive Multi-View Graph Clustering for Remote Sensing Data** \[[paper](https://ojs.aaai.org/index.php/AAAI/article/view/33861)]
+2. [AAAI 2025] **Structure-Adaptive Multi-View Graph Clustering for Remote Sensing Data** \[[paper](https://ojs.aaai.org/index.php/AAAI/article/view/33861)] \[[Code](https://github.com/GuanRX/SAMVGC)]
 3. [MM 2025] **Multi-view Graph Clustering with Dual Relation Optimization for Remote Sensing Data** \[[paper](https://dl.acm.org/doi/abs/10.1145/3746027.3754774)]
 4. [MM 2025] **Multi-view Graph Clustering with Dual Structure Awareness for Remote Sensing Data** \[[paper](https://dl.acm.org/doi/abs/10.1145/3746027.3755870)]
 5. [MM 2025] **Deep Multi-Level Contrastive Clustering for Multi-Modal Remote Sensing Images** \[[paper](https://dl.acm.org/doi/abs/10.1145/3746027.3755073)]
