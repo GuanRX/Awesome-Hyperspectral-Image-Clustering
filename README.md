@@ -1,8 +1,6 @@
 # Awesome-Hyperspectral-Image-Clustering
 The page collects existing papers and codes on hyperspectral image clustering. If you find this repository useful to your research or work, it is really appreciated to star this repository.
 
-**Those friends who have an interest in clustering are cordially invited to add my WeChat:   grx_nudt**
-
 ## Year 2026
 1. [ICML 2026] **Federated Multi-view Clustering for Remote Sensing Data** \[[paper](https://openreview.net/pdf?id=kHLdixnMdi)] \[[Code](https://github.com/GuanRX/FedRSMVC)] 
 2. [AAAI 2026] **Graph Masked Autoencoder for Multi-view Remote Sensing Data Clustering** \[[paper](https://ojs.aaai.org/index.php/AAAI/article/view/39286)] \[[Code](https://github.com/GuanRX/CG-MAE)]
